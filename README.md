@@ -1,6 +1,8 @@
-# Focus Tree Designer for Windows
+# Ironworks for Windows
 
 A Windows app for modding Hearts of Iron IV: design national focus trees and events, and redraw the map, without writing script by hand.
+
+Ironworks was called Focus Tree Designer until version 1.0.2. The installer and the folder your projects are in keep the old name.
 
 This page holds the installer. Its versions are under [Releases](https://github.com/ManxomeFoe/focus-tree-designer-downloads/releases).
 
